@@ -1,0 +1,49 @@
+main page
+
+
+<?php
+
+switch($id) { 
+default: 
+  include('front.php'); 
+break; case "creator": 
+  include('bio.html'); 
+break; case "misc": 
+  include('other.php'); 
+break; case "links": 
+  include('plugs.txt'); 
+break; case "portfolio": 
+  include('portfolio.html'); 
+break; case "archive": 
+  include('front.php'); 
+
+} ?> 
+
+
+
+subpages
+
+misc
+
+<?php
+if ($misc_id == "car") { 
+  include('car.php');
+} 
+elseif ($misc_id == "mp3") { 
+  include('mp3archive.php');
+}
+else{
+   include('other.html');
+}
+ ?> 
+
+
+Main journal
+
+<?php
+
+
+if (isset($article)) {
+     include("$article");
+
+?>

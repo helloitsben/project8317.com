@@ -1,0 +1,15 @@
+
+# Contact info submission
+
+url: project8317.com/
+site_owner: Ben Delmundo Jr.
+address1: 
+address2: 
+city: Manhattan Beach
+state: CA
+country: USA
+postal_code: 90266
+phone_number: 
+display_email: ilubdonutz@project8317.com
+site_name: Project 8317
+site_description: Project8317 is a Portfolio site for Ben Delmundo Jr. showcasing some of his multimedia work.

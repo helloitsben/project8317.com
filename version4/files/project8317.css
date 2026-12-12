@@ -1,0 +1,45 @@
+A:hover 
+	{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+    }
+   body,textarea
+	{
+	scrollbar-face-color: #1E344A;
+	scrollbar-shadow-color: #0D243C;
+	scrollbar-highlight-color: #0D243C;
+	scrollbar-3dlight-color: #1E344A;
+	scrollbar-darkshadow-color:#0D243C;
+	scrollbar-track-color: #000000;
+	scrollbar-arrow-color: #ffffff;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	line-height: normal;
+	color: #55697C;
+	background-attachment: fixed;
+	background-color: #000000;
+	background-image: url(index_back.jpg);
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	list-style-position: inside;
+	list-style-image: none;
+	list-style-type: disc;
+	} 
+.documentfont {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #55697C;
+}

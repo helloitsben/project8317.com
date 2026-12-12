@@ -3,9 +3,37 @@ bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
+[Pp]ictures/
+[Pp]hotography/
+[Vv]ersion_never/
+[Bb]eta/
+_vti_cnf/
+naru/
+sweet/
+news/
+photo/
+polls/
+tagboard/
+guestbook/
+error_docs/
+car/
+[Ll]anguages/
+[Tt]ools/
+[Gg]book/
+[Oo]ld/
+_notes/
+car_damage/
+[Ii]cons/
+[Gg]allery/
+[Dd]igitalrice/
 
 # Other files and folders
 .settings/
+*.bak
+*.dat
+*.lock
+gbookentries.txt
+test.php
 
 # Executables
 *.swf

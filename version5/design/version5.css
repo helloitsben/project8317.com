@@ -1,0 +1,85 @@
+td{
+	font-size: 10px;
+	color: #FFFFFF;
+	font-family:Arial, Helvetica, sans-serif;
+	line-height:15px
+}
+
+.table_head {
+
+    /************************************
+       apply this to table headers
+     ************************************/
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #FFFFFF;
+}
+
+.table_body {
+
+    /************************************
+       apply this to table body
+     ************************************/
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+
+
+A:link    {
+	text-decoration:none;
+	color: #666666;
+}
+A:visited {
+	text-decoration:none;
+	color: #666666;
+}
+body, textarea {
+
+    /************************************
+       obviously the scroll bar look control
+     ************************************/
+    scrollbar-face-color: #C0C0C0;
+	scrollbar-shadow-color: #003366;
+	scrollbar-highlight-color: #42688D;
+	scrollbar-3dlight-color: #C0C0C0;
+	scrollbar-darkshadow-color:#C0C0C0;
+	scrollbar-track-color: #C0C0C0;
+	scrollbar-arrow-color: #ffffff;
+
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	background-color: #C0C0C0;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #000000;
+}
+
+
+a:hover {
+	text-decoration: underline;
+	color: #42688D;
+}
+a:active {
+	text-decoration: none;
+	color: #42688D;
+}
+
+ .transparent {
+    /************************************
+       this will make things transparent 
+     ************************************/
+	background-color: transparent;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #000000;
+}.new {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 8px;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #FF0000;
+	border: 0.5px none #FF0000;
+}
